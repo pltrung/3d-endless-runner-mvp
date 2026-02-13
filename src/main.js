@@ -87,7 +87,6 @@ function gameLoop(time) {
 
   if (state === STATES.CarSelect) {
     updateCarRotation(dt);
-    showScreen();
   }
 
   if (state === STATES.Playing) {
